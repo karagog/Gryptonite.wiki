@@ -4,4 +4,4 @@ This is a place for documentation about the Gryptonite application suite. Due to
 
 Thanks, and Enjoy!
 
-https://sourceforge.net/projects/gpasswordman/ has karagog's Gryptonite video.  If you haven't got time for that, assuming you've installed the program, a good idea, as he says, is to click "Help -> What's This?" to get tool tips on various features.  Clicking one of your entries and then clicking "Pop Out" will navigate to the URL, assuming you put one in.  Then you can double click and paste user name and double click and paste password.
+https://sourceforge.net/projects/gpasswordman/ has karagog's Gryptonite video.  I have "getting started" documentation posted at https://metarhyme.wordpress.com/gryptodocu/ for those requiring hand-holding - I hope it's enough.  If karagog has no objection I suppose its content could wind up in this wiki.
