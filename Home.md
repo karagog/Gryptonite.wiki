@@ -4,4 +4,4 @@ This is a place for documentation about the Gryptonite application suite. Due to
 
 Thanks, and Enjoy!
 
-https://sourceforge.net/projects/gpasswordman/ has karagog's Gryptonite video.  I have "getting started" documentation posted at https://metarhyme.wordpress.com/gryptodocu/ for those requiring hand-holding - I hope it's enough.  If karagog has no objection I suppose its content could wind up in this wiki.
+A complaint at http://www.techradar.com/news/software/applications/8-of-the-best-linux-password-managers-916152/10 is that, "A small tooltip for each button on mouse-over is useful, but this shouldn't be the extent of the documentation for any type of software – not just password managers."  I have started a "how to get started" documentation at https://metarhyme.wordpress.com/gryptodocu/ to respond to this complaint from 2011.  I suppose my wordpress metarhyme content could wind up here if it gets fit and finished.  Also, https://sourceforge.net/projects/gpasswordman/ has karagog's Gryptonite video - his "fifty cent tour."
